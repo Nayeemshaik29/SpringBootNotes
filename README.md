@@ -1,5 +1,7 @@
 # Spring Boot Notes 📝
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Boot Notes banner"/></p>
+
 > PDF study notes for the Spring Boot ecosystem.
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot)
