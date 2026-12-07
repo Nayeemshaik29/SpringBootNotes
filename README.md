@@ -1,20 +1,24 @@
-# Spring Boot Notes 📝
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Spring Boot Notes: an open book standing for three PDF notes.">
+  </picture>
+</p>
 
-<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Boot Notes banner"/></p>
+Study notes on Spring Boot and Git, saved as PDFs.
 
-> PDF study notes for the Spring Boot ecosystem.
+![Format](https://img.shields.io/badge/format-PDF-3A1D12?labelColor=3A1D12&color=7FDBFF)
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot)
-![Format](https://img.shields.io/badge/format-PDF-red)
+| Note | Pages | Topic |
+|---|---|---|
+| [SpringBoot Web MVC.pdf](<SpringBoot Web MVC.pdf>) | about 10 | Spring Web MVC |
+| [SpringDataJPA.pdf](SpringDataJPA.pdf) | about 13 | Spring Data JPA |
+| [Git and GitHub.pdf](<Git and GitHub.pdf>) | about 10 | Git and GitHub |
 
-| Notes | Covers |
-|---|---|
-| [SpringBoot Web MVC.pdf](<SpringBoot Web MVC.pdf>) | Controllers, request mapping, the web layer |
-| [SpringDataJPA.pdf](SpringDataJPA.pdf) | Repositories, entities, queries |
-| [Git and GitHub.pdf](<Git and GitHub.pdf>) | Version control workflow |
+Hands-on code: [SpringBootLearn](https://github.com/Nayeemshaik29/SpringBootLearn) and [Production-Ready-Features-SpringBoot](https://github.com/Nayeemshaik29/Production-Ready-Features-SpringBoot).
 
-Hands-on code: [SpringBootLearn](https://github.com/Nayeemshaik29/SpringBootLearn) · [Production-Ready-Features-SpringBoot](https://github.com/Nayeemshaik29/Production-Ready-Features-SpringBoot)
+## Author
 
----
-
-<p align="center">Built by <a href="https://github.com/Nayeemshaik29"><b>Shaik Nayeem Basha</b></a> · <a href="https://nayeem-shaik.vercel.app">Portfolio</a></p>
+**Shaik Nayeem Basha**, Associate Software Engineer.
+[GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
